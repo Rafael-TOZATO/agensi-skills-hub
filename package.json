@@ -11,7 +11,7 @@
     "check:catalog": "node scripts/catalog-check.mjs",
     "test": "node --test tests/catalog.test.mjs",
     "lint": "eslint src --max-warnings=0",
-    "verify": "npm run check:catalog && npm run typecheck && npm test && npm run build"
+    "verify": "npm run check:catalog && npm run lint && npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
     "@vitejs/plugin-react": "4.3.4",
