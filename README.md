@@ -1,16 +1,17 @@
 <div align="center">
 
-# Agensi Skills Hub
+# 🚀 Agensi Skills Hub — Agent Skills & Quality Gates
 
-**Catálogo independente de Agent Skills, automações e governança técnica por Rafael Ornelas Tozato**
+### Arquiteturas executáveis, automações em produção e governança técnica por **Rafael Ornelas Tozato**
+`Privacy-First` · `Offline-First` · `Streaming & CDC` · `BI & KPIs` · `MCP / Agent Ready`
+
+![Banner Agensi Skills Hub](./banner-agensi-skill.gif)
 
 [![Agensi.io](https://img.shields.io/badge/Agensi.io-Creator%20Hub-0f172a?style=for-the-badge)](https://www.agensi.io/creators/rafael-ornelas-tozato)
 [![GitHub](https://img.shields.io/badge/GitHub-Rafael--TOZATO-181717?style=for-the-badge&logo=github)](https://github.com/Rafael-TOZATO)
-[![Stack](https://img.shields.io/badge/Stack-React%2019%20%7C%20TypeScript%205%20%7C%20Vite%206-2563eb?style=for-the-badge)](#stack-e-arquitetura)
-[![Governance](https://img.shields.io/badge/Governance-SKILL.md%20%2B%20AGENTS.md-16a34a?style=for-the-badge)](#governança-e-qualidade)
-[![Deploy](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](#deploy)
-
-![Banner Agensi Skills Hub](./banner-agensi-skills-hub.gif)
+[![Stack](https://img.shields.io/badge/Stack-React%2019%20%7C%20TS%205%20%7C%20Vite%206-2563eb?style=for-the-badge)](#3-stack-e-arquitetura)
+[![Governance](https://img.shields.io/badge/Governance-SKILL.md%20%2B%20AGENTS.md-16a34a?style=for-the-badge)](#4-governança-e-qualidade)
+[![Deploy](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](#5-execução-local-e-deploy)
 
 </div>
 
