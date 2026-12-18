@@ -23,25 +23,42 @@ O **Agensi Skills Hub** centraliza a vitrine técnica das skills publicadas na *
 
 ## 2. Catálogo de Skills por Categoria
 
-### ⚡ Destaque & Automação de QA
-| Skill | Preço | Escopo Principal | Link |
-| :--- | :---: | :--- | :--- |
-| **Playwright QA Architect** | `US$ 9` | Automação E2E, OpenAPI e arquitetura de testes com Playwright e TypeScript | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+### 🧪 QA, Testes & Engenharia de Software
+| Skill | Escopo Principal | Link |
+| :--- | :--- | :--- |
+| **Arquiteto de QA para Dramaturgo \| Automação E2E e...** | Matrizes de teste, specs resilientes em Playwright TypeScript (UI e API) e *quality gates* | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **GuardAI AppSec** | Análise de código e configurações da aplicação em busca de vulnerabilidades de segurança | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **Arquiteto de Padrões de Projeto Java** | Refatoração e estruturação de código Java em soluções organizadas, testáveis e fáceis de manter | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
 
-### 🔄 Engenharia de Dados & Streaming
-| Skill | Preço | Escopo Principal | Link |
-| :--- | :---: | :--- | :--- |
-| **Real-Time Payment Fraud Detection & Streaming** | `US$ 8` | Pipelines em tempo real com PostgreSQL CDC (Debezium), Avro, Flink SQL e ACLs | [Ver skill](https://www.agensi.io/skills/real-time-payment-fraud-detection-streaming) |
+### 🔄 Dados, Streaming & Bancos de Dados
+| Skill | Escopo Principal | Link |
+| :--- | :--- | :--- |
+| **Detecção e Streaming de Fraude em Pagamentos em Tempo Real** | Pipelines de pagamento em tempo real com PostgreSQL CDC, esquemas Avro e lógica de fraude | [Ver skill](https://www.agensi.io/skills/real-time-payment-fraud-detection-streaming) |
+| **Especialista em Banco de Dados MySQL** | Criação e estruturação de bancos MySQL, consultas SQL e relacionamentos de tabelas | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **SCR Financial Intelligence** | Inteligência financeira para interpretar relatórios do Sistema de Informações de Crédito | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
 
-### 🤖 Automação de Processos & Operações
-| Skill | Preço | Escopo Principal | Link |
-| :--- | :---: | :--- | :--- |
-| **Cobranças Inteligentes com n8n** | `US$ 8` | Automação de lembretes de cobrança com n8n, Google Sheets e Gmail | [Ver skill](https://www.agensi.io/skills/cobran-as-inteligentes-com-n8n) |
+### 🤖 Automação, Fluxos & Conteúdo
+| Skill | Escopo Principal | Link |
+| :--- | :--- | :--- |
+| **Cobranças Inteligentes com n8n** | Automação de lembretes de cobrança por e-mail com n8n, Google Sheets e Gmail | [Ver skill](https://www.agensi.io/skills/cobran-as-inteligentes-com-n8n) |
+| **Habilidade de Fluxo de Trabalho Financeiro — RPA, n8n & Gemini** | Extração de tabelas financeiras HTML com Python e normalização de valores de moeda | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **Oficina Editorial de E-Books** | Transformação de briefing editorial em pacote estruturado para produção de e-books | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
 
-### 📊 Business Intelligence & Dashboards
-| Skill | Preço | Escopo Principal | Link |
-| :--- | :---: | :--- | :--- |
-| **Atlas Sales Intelligence \| Dashboard de KPIs de Vendas** | `US$ 7` | Dashboard em React, TypeScript, Tailwind CSS e Vite com filtros e exportação CSV | [Ver skill](https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas) |
+### 🛡️ Governança Industrial, Qualidade 4.0 & RH
+| Skill | Escopo Principal | Link |
+| :--- | :--- | :--- |
+| **Governança da Qualidade Industrial 4.0 \| Governança da...** | Governança especializada em Qualidade Industrial 4.0 aplicada a operações | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **Governança da Qualidade Industrial 4.0** | Organização de processos de fábrica e resolução de problemas com ferramentas de origem | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **INTELIGÊNCIA DE QUALIDADE TOZATO** | Organização de dados laboratoriais e investigação de desvios de qualidade | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **Inteligência de Força de Trabalho em Análise de RH** | Transformação de dados de Recursos Humanos em inteligência gerencial e análise de qualidade | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **Auditor de Correspondência e Otimização de Currículos ATS** | Análise de aderência do currículo a vagas e identificação de lacunas para ATS | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+
+### 📊 BI, Recomendação & Assistentes
+| Skill | Escopo Principal | Link |
+| :--- | :--- | :--- |
+| **Inteligência de Vendas Atlas \| Dashboard de KPIs de Vendas** | Dashboard de vendas em React, TypeScript, Tailwind CSS e Vite | [Ver skill](https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas) |
+| **Recomendador de Música do SoundGraph** | Recomendações musicais personalizadas com base em perfis de ouvintes | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **GEO EXPLORER \| Assistente de Trilhas de Aprendizagem com...** | Assistente inteligente de aprendizagem para trilhas e estudos | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
 
 ## 3. Stack e Arquitetura
 
