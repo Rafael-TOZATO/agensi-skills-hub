@@ -64,29 +64,14 @@ npm run dev
 ```
 ---
 
-## 📬 CONTATOS E PERFIS
+## 📬 Contatos e Perfis
 
-💻 **PROJECTS & PORTFOLIOS**
-- **App Ecosystem / Dev Hub:**<br>https://tozato-ai-core.vercel.app
-- **Rafael Tozato | Hub Profissional:**<br>https://rafael-tozato-hub.vercel.app
-
-🧩 **AGENSI.IO**
-- **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
-
-🐙 **CODES & REPOSITORIES**
-- **GitHub:**<br>https://github.com/Rafael-TOZATO
-
-✍️ **ARTICLES & PUBLICATIONS**
-- **Medium:**<br>https://medium.com/@ornelas.tozato
-- **DEV Community:**<br>https://dev.to/rafaeltozato
-
-🪟 **MICROSOFT LEARN**
-- **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-
-💼 **LINKEDIN**
-- **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
-
-📬 **CONTACT**
-- **E-mail:**<br>ornelas.tozato@gmail.com
-
-
+| Categoria | Acesso Rápido |
+| :--- | :--- |
+| **🚀 Hubs & Projetos** | [![Dev Hub](https://img.shields.io/badge/tozato--ai--core-Dev%20Hub-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://tozato-ai-core.vercel.app) [![Hub Profissional](https://img.shields.io/badge/rafael--tozato--hub-Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=white)](https://rafael-tozato-hub.vercel.app) |
+| **🧩 Agensi.io** | [![Agensi Creator](https://img.shields.io/badge/Agensi.io-Creator%20Profile-10b981?style=for-the-badge&logo=sparkles&logoColor=white)](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| **💻 Código** | [![GitHub](https://img.shields.io/badge/GitHub-Rafael--TOZATO-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rafael-TOZATO) |
+| **✍️ Conteúdo** | [![Medium](https://img.shields.io/badge/Medium-@ornelas.tozato-f59e0b?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ornelas.tozato) [![DEV.to](https://img.shields.io/badge/DEV.to-rafaeltozato-a855f7?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/rafaeltozato) |
+| **🎓 Certificações** | [![Microsoft Learn](https://img.shields.io/badge/Microsoft%20Learn-Perfil-06b6d4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209) |
+| **💼 Rede** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-rafaeltozato81-0284c7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaeltozato81) |
+| **✉️ Contato** | [![E-mail](https://img.shields.io/badge/E--mail-ornelas.tozato%40gmail.com-f43f5e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ornelas.tozato@gmail.com) |
