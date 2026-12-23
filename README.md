@@ -9,86 +9,65 @@
 
 [![Agensi.io](https://img.shields.io/badge/Agensi.io-Creator%20Hub-0f172a?style=for-the-badge)](https://www.agensi.io/creators/rafael-ornelas-tozato)
 [![GitHub](https://img.shields.io/badge/GitHub-Rafael--TOZATO-181717?style=for-the-badge&logo=github)](https://github.com/Rafael-TOZATO)
-[![Stack](https://img.shields.io/badge/Stack-React%2019%20%7C%20TS%205%20%7C%20Vite%206-2563eb?style=for-the-badge)](#3-stack-e-arquitetura)
-[![Governance](https://img.shields.io/badge/Governance-SKILL.md%20%2B%20AGENTS.md-16a34a?style=for-the-badge)](#4-governança-e-qualidade)
-[![Deploy](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](#5-execução-local-e-deploy)
+[![Deploy](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel)](https://agensi-skills-hub.vercel.app)
 
 </div>
 
-## 1. Visão Geral
+## 1. Visão geral
 
-O **Agensi Skills Hub** centraliza a vitrine técnica das skills publicadas na **Agensi.io**, com foco em reprodutibilidade, *quality gates*, isolamento de segredos (`.env`) e compatibilidade com agentes de IA (**Claude Code**, **Codex CLI**, **Gemini CLI**, **Cursor**, **OpenClaw** e **GitHub Copilot**).
+O **Agensi Skills Hub** é uma vitrine independente para centralizar as skills, ferramentas e publicações de Rafael Ornelas Tozato no ecossistema Agensi.io. O catálogo apresenta **19 registros**: as 17 publicações oficiais atualmente indexadas no perfil e duas entradas recentes identificadas nas capturas mais novas do painel do criador.
 
-> **Nota de alinhamento:** a interface web exibe busca textual, filtros por área e destaques. Mantenha a contagem de skills da aplicação sincronizada com as publicações ativas no perfil oficial da Agensi.io.
+As duas entradas recentes — **Atlas Sales Intelligence — Analisador de CSV e Auditor de KPI** e **Inteligência CAPA Industrial | Governança da Qualidade 4.0** — apontam para o perfil oficial do criador enquanto os links individuais de publicação não estão disponíveis no catálogo-fonte. Não são gerados slugs presumidos.
 
-## 2. Catálogo de Skills por Categoria
+## 2. Catálogo por frente de atuação
 
-### 🧪 QA, Testes & Engenharia de Software
-| Skill | Escopo Principal | Link |
-| :--- | :--- | :--- |
-| **Arquiteto de QA para Dramaturgo \| Automação E2E e...** | Matrizes de teste, specs resilientes em Playwright TypeScript (UI e API) e *quality gates* | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **GuardAI AppSec** | Análise de código e configurações da aplicação em busca de vulnerabilidades de segurança | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **Arquiteto de Padrões de Projeto Java** | Refatoração e estruturação de código Java em soluções organizadas, testáveis e fáceis de manter | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| Skill | Área | Acesso |
+|---|---|---|
+| Atlas Sales Intelligence — Analisador de CSV e Auditor de KPI | BI e análise comercial | [Perfil Agensi](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| Inteligência CAPA Industrial \| Governança da Qualidade 4.0 | Qualidade e governança | [Perfil Agensi](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| Playwright QA Architect \| Automação E2E e OpenAPI | QA e engenharia de software | [Publicação](https://www.agensi.io/skills/playwright-qa-architect-automa-o-e2e-e-openapi) |
+| Oficina Editorial de E-books | Produtividade e conteúdo | [Publicação](https://www.agensi.io/skills/oficina-editorial-de-e-books) |
+| Finance Workflow Skill — RPA, n8n e Gemini | Automação financeira | [Publicação](https://www.agensi.io/skills/finance-workflow-skill-rpa-n8n-gemini) |
+| GuardAI AppSec | Segurança de aplicações | [Publicação](https://www.agensi.io/skills/guardai-appsec) |
+| Arquiteto de Padrões de Projeto Java | Engenharia de software | [Publicação](https://www.agensi.io/skills/arquiteto-de-padr-es-de-projeto-java) |
+| SCR Financial Intelligence | Inteligência financeira | [Publicação](https://www.agensi.io/skills/scr-financial-intelligence) |
+| SoundGraph Music Recommender | Dados e recomendação | [Publicação](https://www.agensi.io/skills/soundgraph-music-recommender) |
+| Industrial Quality Governance 4.0 \| Governança da Qualidade | Qualidade industrial | [Publicação](https://www.agensi.io/skills/industrial-quality-governance-4-0-governan-a-da-qualidade) |
+| GEO EXPLORER \| Trilhas de Aprendizagem com MCP | Aprendizagem e produtividade | [Publicação](https://www.agensi.io/skills/geo-explorer-assistente-de-trilhas-de-aprendizagem-com-mcp) |
+| TOZATO QUALITY INTELLIGENCE | Inteligência da qualidade | [Publicação](https://www.agensi.io/skills/tozato-quality-intelligence) |
+| Especialista em Banco de Dados MySQL | Dados e bancos | [Publicação](https://www.agensi.io/skills/especialista-em-banco-de-dados-mysql) |
+| HR Analytics Workforce Intelligence | Analytics de RH | [Publicação](https://www.agensi.io/skills/hr-analytics-workforce-intelligence) |
+| ATS Resume Match & Optimization Auditor | RH e recrutamento | [Publicação](https://www.agensi.io/skills/ats-resume-match-optimization-auditor) |
+| Industrial Quality Governance 4.0 | Governança industrial | [Publicação](https://www.agensi.io/skills/industrial-quality-governance-4-0) |
+| Real-Time Payment Fraud Detection & Streaming | Dados e antifraude | [Publicação](https://www.agensi.io/skills/real-time-payment-fraud-detection-streaming) |
+| Cobranças Inteligentes com n8n | Automação financeira | [Publicação](https://www.agensi.io/skills/cobran-as-inteligentes-com-n8n) |
+| Inteligência de Vendas Atlas \| Dashboard de KPIs de Vendas | BI e vendas | [Publicação](https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas) |
 
-### 🔄 Dados, Streaming & Bancos de Dados
-| Skill | Escopo Principal | Link |
-| :--- | :--- | :--- |
-| **Detecção e Streaming de Fraude em Pagamentos em Tempo Real** | Pipelines de pagamento em tempo real com PostgreSQL CDC, esquemas Avro e lógica de fraude | [Ver skill](https://www.agensi.io/skills/real-time-payment-fraud-detection-streaming) |
-| **Especialista em Banco de Dados MySQL** | Criação e estruturação de bancos MySQL, consultas SQL e relacionamentos de tabelas | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **SCR Financial Intelligence** | Inteligência financeira para interpretar relatórios do Sistema de Informações de Crédito | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+## 3. Stack e arquitetura
 
-### 🤖 Automação, Fluxos & Conteúdo
-| Skill | Escopo Principal | Link |
-| :--- | :--- | :--- |
-| **Cobranças Inteligentes com n8n** | Automação de lembretes de cobrança por e-mail com n8n, Google Sheets e Gmail | [Ver skill](https://www.agensi.io/skills/cobran-as-inteligentes-com-n8n) |
-| **Habilidade de Fluxo de Trabalho Financeiro — RPA, n8n & Gemini** | Extração de tabelas financeiras HTML com Python e normalização de valores de moeda | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **Oficina Editorial de E-Books** | Transformação de briefing editorial em pacote estruturado para produção de e-books | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+- React 19, TypeScript 5, Vite 6 e Lucide React.
+- Catálogo centralizado em `src/data/skills.ts`.
+- Busca textual, filtros por área, destaques e layout responsivo.
+- Banner animado preservado em `banner-agensi-skill.gif`.
+- Links externos com isolamento de contexto e metadados Open Graph.
 
-### 🛡️ Governança Industrial, Qualidade 4.0 & RH
-| Skill | Escopo Principal | Link |
-| :--- | :--- | :--- |
-| **Governança da Qualidade Industrial 4.0 \| Governança da...** | Governança especializada em Qualidade Industrial 4.0 aplicada a operações | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **Governança da Qualidade Industrial 4.0** | Organização de processos de fábrica e resolução de problemas com ferramentas de origem | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **INTELIGÊNCIA DE QUALIDADE TOZATO** | Organização de dados laboratoriais e investigação de desvios de qualidade | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **Inteligência de Força de Trabalho em Análise de RH** | Transformação de dados de Recursos Humanos em inteligência gerencial e análise de qualidade | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **Auditor de Correspondência e Otimização de Currículos ATS** | Análise de aderência do currículo a vagas e identificação de lacunas para ATS | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+## 4. Governança e qualidade
 
-### 📊 BI, Recomendação & Assistentes
-| Skill | Escopo Principal | Link |
-| :--- | :--- | :--- |
-| **Inteligência de Vendas Atlas \| Dashboard de KPIs de Vendas** | Dashboard de vendas em React, TypeScript, Tailwind CSS e Vite | [Ver skill](https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas) |
-| **Recomendador de Música do SoundGraph** | Recomendações musicais personalizadas com base em perfis de ouvintes | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **GEO EXPLORER \| Assistente de Trilhas de Aprendizagem com...** | Assistente inteligente de aprendizagem para trilhas e estudos | [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+- `SKILL.md` e `AGENTS.md` definem escopo, critérios e limites.
+- Verificação automatizada de 19 IDs e 17 URLs oficiais únicas.
+- Typecheck, lint, testes automatizados e build de produção.
+- Nenhuma credencial ou variável privada deve ser versionada.
 
-## 3. Stack e Arquitetura
+## 5. Execução local
 
-* **Frontend & Build:** React 19 · TypeScript 5 · Vite 6 · Lucide React · CSS responsivo
-* **Experiência:** tema escuro, navegação por teclado, respeito a movimento reduzido e metadados Open Graph / Twitter
-* **Estrutura de pastas:** `src/`, `tests/`, `scripts/`, `docs/` e `.github/workflows/`
-
-## 4. Governança e Qualidade
-
-* **Contratos de agente:** `SKILL.md` e `AGENTS.md` definindo entradas, fluxo, critérios de validação e limites de escopo.
-* **Segurança:** exclusão estrita de `.env` e credenciais via `.gitignore`, além de checagens estáticas antes de publicar.
-* **Pipeline de validação:** verificação de integridade do catálogo, tipagem TypeScript, testes automatizados e build de produção.
-
-## 5. Execução Local e Deploy
-
-### Instalação e desenvolvimento
 ```bash
 npm install
 npm run dev
+npm run verify
 ```
----
 
-## 📬 Contatos e Perfis
+## 6. Links oficiais
 
-| Categoria | Acesso Rápido |
-| :--- | :--- |
-| **🚀 Hubs & Projetos** | [![Dev Hub](https://img.shields.io/badge/tozato--ai--core-Dev%20Hub-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://tozato-ai-core.vercel.app) [![Hub Profissional](https://img.shields.io/badge/rafael--tozato--hub-Portfolio-38bdf8?style=for-the-badge&logo=vercel&logoColor=white)](https://rafael-tozato-hub.vercel.app) |
-| **🧩 Agensi.io** | [![Agensi Creator](https://img.shields.io/badge/Agensi.io-Creator%20Profile-10b981?style=for-the-badge&logo=sparkles&logoColor=white)](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| **💻 Código** | [![GitHub](https://img.shields.io/badge/GitHub-Rafael--TOZATO-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rafael-TOZATO) |
-| **✍️ Conteúdo** | [![Medium](https://img.shields.io/badge/Medium-@ornelas.tozato-f59e0b?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ornelas.tozato) [![DEV.to](https://img.shields.io/badge/DEV.to-rafaeltozato-a855f7?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/rafaeltozato) |
-| **🎓 Certificações** | [![Microsoft Learn](https://img.shields.io/badge/Microsoft%20Learn-Perfil-06b6d4?style=for-the-badge&logo=microsoft&logoColor=white)](https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209) |
-| **💼 Rede** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-rafaeltozato81-0284c7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaeltozato81) |
-| **✉️ Contato** | [![E-mail](https://img.shields.io/badge/E--mail-ornelas.tozato%40gmail.com-f43f5e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ornelas.tozato@gmail.com) |
+- [Perfil Agensi.io](https://www.agensi.io/creators/rafael-ornelas-tozato)
+- [Aplicação publicada](https://agensi-skills-hub.vercel.app/)
+- [Repositório GitHub](https://github.com/Rafael-TOZATO/agensi-skills-hub)

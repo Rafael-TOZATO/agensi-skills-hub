@@ -1,1 +1,8 @@
-import {readFileSync} from 'node:fs'; const source=readFileSync(new URL('../src/data/skills.ts',import.meta.url),'utf8'); const ids=[...source.matchAll(/id:'([^']+)'/g)].map(x=>x[1]); const urls=[...source.matchAll(/url:'(https:\/\/www\.agensi\.io\/skills\/[^']+)'/g)].map(x=>x[1]); if(ids.length!==17||new Set(ids).size!==ids.length||new Set(urls).size!==urls.length) throw new Error('Catálogo inválido: IDs/URLs duplicados ou quantidade inesperada.'); for(const slug of ['real-time-payment-fraud-detection-streaming','cobran-as-inteligentes-com-n8n','atlas-sales-intelligence-dashboard-de-kpis-de-vendas','playwright-qa-architect-automa-o-e2e-e-openapi']) if(!urls.some(u=>u.endsWith(slug))) throw new Error('Link obrigatório ausente: '+slug); console.log('Catalog integrity OK: 17 unique skill IDs and 17 unique official URLs.');
+import {readFileSync} from 'node:fs';
+const source=readFileSync(new URL('../src/data/skills.ts',import.meta.url),'utf8');
+const ids=[...source.matchAll(/id:'([^']+)'/g)].map(x=>x[1]);
+const urls=[...source.matchAll(/url:'(https:\/\/www\.agensi\.io\/skills\/[^']+)'/g)].map(x=>x[1]);
+if(ids.length!==19||new Set(ids).size!==19) throw new Error('Catálogo inválido: esperado 19 IDs únicos.');
+if(urls.length!==17||new Set(urls).size!==17) throw new Error('Catálogo inválido: esperado 17 URLs oficiais únicas do perfil.');
+for(const id of ['atlas-csv-auditor','industrial-capa-intelligence','playwright-qa-architect','payment-fraud-streaming','cobrancas-n8n','atlas-sales']) if(!ids.includes(id)) throw new Error('Registro obrigatório ausente: '+id);
+console.log('Catalog integrity OK: 19 records, 17 unique official Agensi skill URLs, 2 profile-linked recent additions.');
