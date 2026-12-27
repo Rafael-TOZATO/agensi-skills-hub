@@ -15,17 +15,18 @@
 
 ## 1. Visão geral
 
-O **Agensi Skills Hub** é uma vitrine independente para centralizar as skills, ferramentas e publicações de Rafael Ornelas Tozato no ecossistema Agensi.io. O catálogo apresenta **19 registros**: as 17 publicações oficiais atualmente indexadas no perfil e duas entradas recentes identificadas nas capturas mais novas do painel do criador.
+O **Agensi Skills Hub** é uma vitrine independente para centralizar as skills, ferramentas e publicações de Rafael Ornelas Tozato no ecossistema Agensi.io. O catálogo apresenta **20 ferramentas** com links individuais de publicação na Agensi.io, conferidos a partir do perfil do criador e das URLs fornecidas.
 
-As duas entradas recentes — **Atlas Sales Intelligence — Analisador de CSV e Auditor de KPI** e **Inteligência CAPA Industrial | Governança da Qualidade 4.0** — apontam para o perfil oficial do criador enquanto os links individuais de publicação não estão disponíveis no catálogo-fonte. Não são gerados slugs presumidos.
+As 20 ferramentas possuem acesso individual. O catálogo mantém os links oficiais de publicação e não utiliza links genéricos para substituir páginas de skills.
 
 ## 2. Catálogo por frente de atuação
 
 | Skill | Área | Acesso |
 |---|---|---|
-| Atlas Sales Intelligence — Analisador de CSV e Auditor de KPI | BI e análise comercial | [Perfil Agensi](https://www.agensi.io/creators/rafael-ornelas-tozato) |
-| Inteligência CAPA Industrial \| Governança da Qualidade 4.0 | Qualidade e governança | [Perfil Agensi](https://www.agensi.io/creators/rafael-ornelas-tozato) |
+| Atlas Sales Intelligence — Analisador de CSV e Auditor de KPI | BI e análise comercial | [Publicação](https://www.agensi.io/skills/atlas-sales-intelligence-csv-analyzer-kpi-auditor) |
+| Inteligência CAPA Industrial \| Governança da Qualidade 4.0 | Qualidade e governança | [Publicação](https://www.agensi.io/skills/industrial-capa-intelligence-governan-a-da-qualidade-4-0) |
 | Playwright QA Architect \| Automação E2E e OpenAPI | QA e engenharia de software | [Publicação](https://www.agensi.io/skills/playwright-qa-architect-automa-o-e2e-e-openapi) |
+| Game Copilot Architect | Engenharia de software e jogos | [Publicação](https://www.agensi.io/skills/game-copilot-architect) |
 | Oficina Editorial de E-books | Produtividade e conteúdo | [Publicação](https://www.agensi.io/skills/oficina-editorial-de-e-books) |
 | Finance Workflow Skill — RPA, n8n e Gemini | Automação financeira | [Publicação](https://www.agensi.io/skills/finance-workflow-skill-rpa-n8n-gemini) |
 | GuardAI AppSec | Segurança de aplicações | [Publicação](https://www.agensi.io/skills/guardai-appsec) |
@@ -39,7 +40,7 @@ As duas entradas recentes — **Atlas Sales Intelligence — Analisador de CSV e
 | HR Analytics Workforce Intelligence | Analytics de RH | [Publicação](https://www.agensi.io/skills/hr-analytics-workforce-intelligence) |
 | ATS Resume Match & Optimization Auditor | RH e recrutamento | [Publicação](https://www.agensi.io/skills/ats-resume-match-optimization-auditor) |
 | Industrial Quality Governance 4.0 | Governança industrial | [Publicação](https://www.agensi.io/skills/industrial-quality-governance-4-0) |
-| Real-Time Payment Fraud Detection & Streaming | Dados e antifraude | [Publicação](https://www.agensi.io/skills/real-time-payment-fraud-detection-streaming) |
+| Pipeline de Pagamentos em Tempo Real e Detecção de Fraudes | Dados e antifraude | [Publicação](https://www.agensi.io/skills/pipeline-de-pagamentos-em-tempo-real-e-detec-o-de-fraudes) |
 | Cobranças Inteligentes com n8n | Automação financeira | [Publicação](https://www.agensi.io/skills/cobran-as-inteligentes-com-n8n) |
 | Inteligência de Vendas Atlas \| Dashboard de KPIs de Vendas | BI e vendas | [Publicação](https://www.agensi.io/skills/atlas-sales-intelligence-dashboard-de-kpis-de-vendas) |
 
@@ -54,7 +55,7 @@ As duas entradas recentes — **Atlas Sales Intelligence — Analisador de CSV e
 ## 4. Governança e qualidade
 
 - `SKILL.md` e `AGENTS.md` definem escopo, critérios e limites.
-- Verificação automatizada de 19 IDs e 17 URLs oficiais únicas.
+- Verificação automatizada de 20 IDs e 20 URLs oficiais únicas.
 - Typecheck, lint, testes automatizados e build de produção.
 - Nenhuma credencial ou variável privada deve ser versionada.
 
