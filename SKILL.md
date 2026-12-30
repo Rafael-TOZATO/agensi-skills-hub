@@ -19,9 +19,11 @@ Maintain the independent Agensi Skills Hub application and its public catalogue.
 8. Open a pull request and merge only after required quality gates pass. Verify the production deployment URL after release.
 
 ## Catalogue integrity
-- Maintain the 19 records approved from the current creator inventory: 17 indexed Agensi listings and two recent additions visible in the creator screenshots.
-- The two recent entries without a confirmed direct listing URL must link to the creator profile, not to a guessed slug.
-- Keep the 17 confirmed official listing URLs unique.
+- Maintain all 21 catalogued records and their unique IDs.
+- Every record must use its canonical Agensi skill URL. Do not replace an individual listing with a guessed slug or generic creator link.
+- Keep all 21 official listing URLs unique.
+- The Tozato AI Core Demo entry belongs to the existing `Software Engineering` category and links to `https://www.agensi.io/skills/tozato-ai-core-demo`.
+- Display the demo listing price only while the Agensi publication continues to show US$ 30.
 - Do not fabricate prices, ratings, descriptions, or publication status.
 
 ## Quality requirements

@@ -15,9 +15,9 @@
 
 ## 1. Visão geral
 
-O **Agensi Skills Hub** é uma vitrine independente para centralizar as skills, ferramentas e publicações de Rafael Ornelas Tozato no ecossistema Agensi.io. O catálogo apresenta **20 ferramentas** com links individuais de publicação na Agensi.io, conferidos a partir do perfil do criador e das URLs fornecidas.
+O **Agensi Skills Hub** é uma vitrine independente para centralizar as skills, ferramentas e publicações de Rafael Ornelas Tozato no ecossistema Agensi.io. O catálogo apresenta **21 ferramentas** com links individuais de publicação na Agensi.io, conferidos a partir do perfil do criador e das URLs oficiais cadastradas.
 
-As 20 ferramentas possuem acesso individual. O catálogo mantém os links oficiais de publicação e não utiliza links genéricos para substituir páginas de skills.
+As 21 ferramentas possuem acesso individual. O catálogo mantém os links oficiais de publicação e não utiliza links genéricos para substituir páginas de skills.
 
 ## 2. Catálogo por frente de atuação
 
@@ -27,6 +27,7 @@ As 20 ferramentas possuem acesso individual. O catálogo mantém os links oficia
 | Inteligência CAPA Industrial \| Governança da Qualidade 4.0 | Qualidade e governança | [Publicação](https://www.agensi.io/skills/industrial-capa-intelligence-governan-a-da-qualidade-4-0) |
 | Playwright QA Architect \| Automação E2E e OpenAPI | QA e engenharia de software | [Publicação](https://www.agensi.io/skills/playwright-qa-architect-automa-o-e2e-e-openapi) |
 | Game Copilot Architect | Engenharia de software e jogos | [Publicação](https://www.agensi.io/skills/game-copilot-architect) |
+| Tozato AI Core Demo — Engenharia 4.0 e Inteligência Artificial | Engenharia de software e IA aplicada | [Publicação](https://www.agensi.io/skills/tozato-ai-core-demo) |
 | Oficina Editorial de E-books | Produtividade e conteúdo | [Publicação](https://www.agensi.io/skills/oficina-editorial-de-e-books) |
 | Finance Workflow Skill — RPA, n8n e Gemini | Automação financeira | [Publicação](https://www.agensi.io/skills/finance-workflow-skill-rpa-n8n-gemini) |
 | GuardAI AppSec | Segurança de aplicações | [Publicação](https://www.agensi.io/skills/guardai-appsec) |
@@ -55,7 +56,7 @@ As 20 ferramentas possuem acesso individual. O catálogo mantém os links oficia
 ## 4. Governança e qualidade
 
 - `SKILL.md` e `AGENTS.md` definem escopo, critérios e limites.
-- Verificação automatizada de 20 IDs e 20 URLs oficiais únicas.
+- Verificação automatizada de 21 IDs e 21 URLs oficiais únicas.
 - Typecheck, lint, testes automatizados e build de produção.
 - Nenhuma credencial ou variável privada deve ser versionada.
 
